@@ -1,0 +1,2 @@
+# Glamorise-High-End-Lingerie-Boutique-Custom-Shopify-Liquid-Engine-
+A sophisticated Shopify customization project transforming the Dawn theme into a luxury lingerie boutique. Featuring a centered navigation system, extreme-left branding on desktop, custom color-responsive product grids, and mobile-optimized checkout flows. Engineered with custom Liquid sections and advanced CSS for a sleek, photography-forward UI.
